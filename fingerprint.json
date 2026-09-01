@@ -1,0 +1,21 @@
+{
+    "headers": {
+        "Server": {
+            "cloudflare": "Cloudflare",
+            "nginx": "Nginx",
+            "Apache": "Apache"
+        }
+    },
+    "html": {
+        "wp-content": "WordPress",
+        "__next": "Next.js",
+        "_nuxt": "Nuxt",
+        "drupal-settings-json": "Drupal",
+        "vuetify-theme-stylesheet": "Vue.js"
+    },
+    "cookies": {
+        "PHPSESSID": "PHP",
+        "__cf_bm": "Cloudflare",
+        "JSESSIONID": "Java"
+    }
+}

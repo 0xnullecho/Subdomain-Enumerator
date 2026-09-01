@@ -1,0 +1,5 @@
+academy
+blog
+app
+nonexistant
+account
